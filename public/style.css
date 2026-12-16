@@ -1,0 +1,156 @@
+@import url("https://cdn.jsdelivr.net/gh/jgthms/minireset.css@master/minireset.min.css");
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900');
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+:root {
+    --var-light-green: #57e51d;
+    --var-mid-green: #57e51dBF;
+    --var-dark-green: #001c05;
+}
+
+html {
+    font-size: 62.5%;
+    color: var(--var-light-green);
+    font-family: Outfit;
+    font-weight: 300;
+}
+body {
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--var-dark-green);
+    padding-inline: 1.6rem;
+}
+header>a {
+    text-decoration: none;
+    width: fit-content;
+    display: flex;
+    flex-direction: row;
+}
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    width: fit-content;
+    padding: 4rem 2.4rem;
+
+    a:hover {
+        color: var(--var-mid-green);
+    }
+}
+main {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 8rem;
+}
+section {
+    width: 100%;
+}
+form {
+    display: flex;
+    width: 100%;
+    gap: 0.8rem;
+    margin-top: auto;
+}
+footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 1.6rem 4rem;
+}
+
+h1 {
+    font-family: 'Space Mono';
+    font-size: 3.2rem;
+    margin: 0.8rem 0;
+    width: fit-content;
+    height: fit-content;
+
+    span {
+        -webkit-animation: blink 1s step-end infinite;
+        animation: blink 1s step-end infinite;
+    }
+}
+h2 {
+    font-family: 'Space Mono';
+    font-size: 2.4rem;
+}
+h3 {
+    font-family: 'Space Mono';
+    font-size: 1.6rem;
+    width: fit-content;
+}
+p {
+    font-size: 1.6rem;
+    margin-bottom: 0.4rem;
+
+    a {
+        text-transform: uppercase;
+        font-family: 'Space Mono';
+    }
+
+    a:hover{
+        color: rgb(159, 253, 159);
+        filter: drop-shadow(0px 4px 8px black);
+    }
+}
+a {
+    color: var(--var-light-green);
+    text-decoration: none;
+    font-size: 1.6rem;
+    width: fit-content;
+    height: fit-content;
+
+    h1:hover{
+        color: var(--var-mid-green);
+        filter: drop-shadow(0px 4px 8px black);
+    }
+}
+button, textarea {
+    background-color: var(--var-dark-green);
+    border: none;
+    color: var(--var-light-green);
+    font-size: 1.6rem;
+    height: 2.4rem;
+}
+textarea{
+    width: 100%;
+    background-color: #57e51d0D;
+}
+
+@-webkit-keyframes blink {
+    0% {
+        opacity: 1.0;
+    }
+
+    50% {
+        opacity: 0.0;
+    }
+
+    100% {
+        opacity: 1.0;
+    }
+}
+@keyframes blink {
+    0% {
+        opacity: 1.0;
+    }
+
+    50% {
+        opacity: 0.0;
+    }
+
+    100% {
+        opacity: 1.0;
+    }
+}
+
+::placeholder {
+    font-family: 'Outfit';
+    color: var(--var-mid-green);
+}
+*:focus {
+    outline: none !important;
+    border: 1px solid var(--var-light-green);
+    border-radius: .4rem;
+}
