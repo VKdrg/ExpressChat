@@ -116,6 +116,7 @@ button, textarea {
 textarea{
     width: 100%;
     background-color: #57e51d0D;
+    border-radius: 0.4rem;
 }
 
 @-webkit-keyframes blink {
